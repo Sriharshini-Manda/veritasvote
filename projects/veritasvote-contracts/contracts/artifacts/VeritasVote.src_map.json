@@ -1,0 +1,2366 @@
+[
+  {
+    "teal": 1,
+    "source": "contracts\\VeritasVote.algo.ts:20"
+  },
+  {
+    "teal": 2,
+    "source": "contracts\\VeritasVote.algo.ts:20"
+  },
+  {
+    "teal": 3,
+    "source": "contracts\\VeritasVote.algo.ts:20"
+  },
+  {
+    "teal": 15,
+    "source": "contracts\\VeritasVote.algo.ts:20"
+  },
+  {
+    "teal": 16,
+    "source": "contracts\\VeritasVote.algo.ts:20"
+  },
+  {
+    "teal": 17,
+    "source": "contracts\\VeritasVote.algo.ts:20"
+  },
+  {
+    "teal": 18,
+    "source": "contracts\\VeritasVote.algo.ts:20"
+  },
+  {
+    "teal": 19,
+    "source": "contracts\\VeritasVote.algo.ts:20"
+  },
+  {
+    "teal": 20,
+    "source": "contracts\\VeritasVote.algo.ts:20"
+  },
+  {
+    "teal": 21,
+    "source": "contracts\\VeritasVote.algo.ts:20"
+  },
+  {
+    "teal": 25,
+    "source": "contracts\\VeritasVote.algo.ts:20",
+    "errorMessage": "The requested action is not implemented in this contract. Are you using the correct OnComplete? Did you set your app ID?"
+  },
+  {
+    "teal": 30,
+    "source": "contracts\\VeritasVote.algo.ts:29"
+  },
+  {
+    "teal": 31,
+    "source": "contracts\\VeritasVote.algo.ts:29"
+  },
+  {
+    "teal": 34,
+    "source": "contracts\\VeritasVote.algo.ts:29"
+  },
+  {
+    "teal": 35,
+    "source": "contracts\\VeritasVote.algo.ts:29"
+  },
+  {
+    "teal": 38,
+    "source": "contracts\\VeritasVote.algo.ts:29"
+  },
+  {
+    "teal": 39,
+    "source": "contracts\\VeritasVote.algo.ts:29"
+  },
+  {
+    "teal": 40,
+    "source": "contracts\\VeritasVote.algo.ts:29"
+  },
+  {
+    "teal": 44,
+    "source": "contracts\\VeritasVote.algo.ts:29"
+  },
+  {
+    "teal": 48,
+    "source": "contracts\\VeritasVote.algo.ts:30"
+  },
+  {
+    "teal": 49,
+    "source": "contracts\\VeritasVote.algo.ts:30"
+  },
+  {
+    "teal": 50,
+    "source": "contracts\\VeritasVote.algo.ts:30"
+  },
+  {
+    "teal": 51,
+    "source": "contracts\\VeritasVote.algo.ts:30"
+  },
+  {
+    "teal": 52,
+    "source": "contracts\\VeritasVote.algo.ts:30"
+  },
+  {
+    "teal": 53,
+    "source": "contracts\\VeritasVote.algo.ts:30"
+  },
+  {
+    "teal": 57,
+    "source": "contracts\\VeritasVote.algo.ts:31"
+  },
+  {
+    "teal": 58,
+    "source": "contracts\\VeritasVote.algo.ts:31"
+  },
+  {
+    "teal": 59,
+    "source": "contracts\\VeritasVote.algo.ts:31"
+  },
+  {
+    "teal": 60,
+    "source": "contracts\\VeritasVote.algo.ts:31"
+  },
+  {
+    "teal": 61,
+    "source": "contracts\\VeritasVote.algo.ts:31"
+  },
+  {
+    "teal": 65,
+    "source": "contracts\\VeritasVote.algo.ts:33"
+  },
+  {
+    "teal": 66,
+    "source": "contracts\\VeritasVote.algo.ts:33"
+  },
+  {
+    "teal": 67,
+    "source": "contracts\\VeritasVote.algo.ts:33"
+  },
+  {
+    "teal": 71,
+    "source": "contracts\\VeritasVote.algo.ts:34"
+  },
+  {
+    "teal": 72,
+    "source": "contracts\\VeritasVote.algo.ts:34"
+  },
+  {
+    "teal": 73,
+    "source": "contracts\\VeritasVote.algo.ts:34"
+  },
+  {
+    "teal": 77,
+    "source": "contracts\\VeritasVote.algo.ts:35"
+  },
+  {
+    "teal": 78,
+    "source": "contracts\\VeritasVote.algo.ts:35"
+  },
+  {
+    "teal": 79,
+    "source": "contracts\\VeritasVote.algo.ts:35"
+  },
+  {
+    "teal": 80,
+    "source": "contracts\\VeritasVote.algo.ts:29"
+  },
+  {
+    "teal": 85,
+    "source": "contracts\\VeritasVote.algo.ts:38"
+  },
+  {
+    "teal": 86,
+    "source": "contracts\\VeritasVote.algo.ts:38"
+  },
+  {
+    "teal": 87,
+    "source": "contracts\\VeritasVote.algo.ts:38"
+  },
+  {
+    "teal": 88,
+    "source": "contracts\\VeritasVote.algo.ts:38"
+  },
+  {
+    "teal": 89,
+    "source": "contracts\\VeritasVote.algo.ts:38"
+  },
+  {
+    "teal": 92,
+    "source": "contracts\\VeritasVote.algo.ts:38",
+    "errorMessage": "argument 0 (studentWallet) for enrollStudent must be a address"
+  },
+  {
+    "teal": 95,
+    "source": "contracts\\VeritasVote.algo.ts:38"
+  },
+  {
+    "teal": 96,
+    "source": "contracts\\VeritasVote.algo.ts:38"
+  },
+  {
+    "teal": 97,
+    "source": "contracts\\VeritasVote.algo.ts:38"
+  },
+  {
+    "teal": 101,
+    "source": "contracts\\VeritasVote.algo.ts:38"
+  },
+  {
+    "teal": 105,
+    "source": "contracts\\VeritasVote.algo.ts:39"
+  },
+  {
+    "teal": 106,
+    "source": "contracts\\VeritasVote.algo.ts:39"
+  },
+  {
+    "teal": 107,
+    "source": "contracts\\VeritasVote.algo.ts:39"
+  },
+  {
+    "teal": 108,
+    "source": "contracts\\VeritasVote.algo.ts:39"
+  },
+  {
+    "teal": 109,
+    "source": "contracts\\VeritasVote.algo.ts:39"
+  },
+  {
+    "teal": 110,
+    "source": "contracts\\VeritasVote.algo.ts:39"
+  },
+  {
+    "teal": 114,
+    "source": "contracts\\VeritasVote.algo.ts:40"
+  },
+  {
+    "teal": 115,
+    "source": "contracts\\VeritasVote.algo.ts:40"
+  },
+  {
+    "teal": 116,
+    "source": "contracts\\VeritasVote.algo.ts:40"
+  },
+  {
+    "teal": 117,
+    "source": "contracts\\VeritasVote.algo.ts:40"
+  },
+  {
+    "teal": 120,
+    "source": "contracts\\VeritasVote.algo.ts:40",
+    "errorMessage": "Enrollment window has not started"
+  },
+  {
+    "teal": 124,
+    "source": "contracts\\VeritasVote.algo.ts:41"
+  },
+  {
+    "teal": 125,
+    "source": "contracts\\VeritasVote.algo.ts:41"
+  },
+  {
+    "teal": 126,
+    "source": "contracts\\VeritasVote.algo.ts:41"
+  },
+  {
+    "teal": 127,
+    "source": "contracts\\VeritasVote.algo.ts:41"
+  },
+  {
+    "teal": 130,
+    "source": "contracts\\VeritasVote.algo.ts:41",
+    "errorMessage": "Enrollment window is closed"
+  },
+  {
+    "teal": 134,
+    "source": "contracts\\VeritasVote.algo.ts:43"
+  },
+  {
+    "teal": 135,
+    "source": "contracts\\VeritasVote.algo.ts:43"
+  },
+  {
+    "teal": 136,
+    "source": "contracts\\VeritasVote.algo.ts:43"
+  },
+  {
+    "teal": 137,
+    "source": "contracts\\VeritasVote.algo.ts:43"
+  },
+  {
+    "teal": 138,
+    "source": "contracts\\VeritasVote.algo.ts:43"
+  },
+  {
+    "teal": 139,
+    "source": "contracts\\VeritasVote.algo.ts:43"
+  },
+  {
+    "teal": 140,
+    "source": "contracts\\VeritasVote.algo.ts:43"
+  },
+  {
+    "teal": 141,
+    "source": "contracts\\VeritasVote.algo.ts:38"
+  },
+  {
+    "teal": 146,
+    "source": "contracts\\VeritasVote.algo.ts:46"
+  },
+  {
+    "teal": 149,
+    "source": "contracts\\VeritasVote.algo.ts:53"
+  },
+  {
+    "teal": 150,
+    "source": "contracts\\VeritasVote.algo.ts:53"
+  },
+  {
+    "teal": 153,
+    "source": "contracts\\VeritasVote.algo.ts:52"
+  },
+  {
+    "teal": 154,
+    "source": "contracts\\VeritasVote.algo.ts:52"
+  },
+  {
+    "teal": 157,
+    "source": "contracts\\VeritasVote.algo.ts:51"
+  },
+  {
+    "teal": 158,
+    "source": "contracts\\VeritasVote.algo.ts:51"
+  },
+  {
+    "teal": 161,
+    "source": "contracts\\VeritasVote.algo.ts:50"
+  },
+  {
+    "teal": 162,
+    "source": "contracts\\VeritasVote.algo.ts:50"
+  },
+  {
+    "teal": 165,
+    "source": "contracts\\VeritasVote.algo.ts:49"
+  },
+  {
+    "teal": 166,
+    "source": "contracts\\VeritasVote.algo.ts:49"
+  },
+  {
+    "teal": 169,
+    "source": "contracts\\VeritasVote.algo.ts:48"
+  },
+  {
+    "teal": 170,
+    "source": "contracts\\VeritasVote.algo.ts:48"
+  },
+  {
+    "teal": 173,
+    "source": "contracts\\VeritasVote.algo.ts:47"
+  },
+  {
+    "teal": 174,
+    "source": "contracts\\VeritasVote.algo.ts:47"
+  },
+  {
+    "teal": 177,
+    "source": "contracts\\VeritasVote.algo.ts:46"
+  },
+  {
+    "teal": 178,
+    "source": "contracts\\VeritasVote.algo.ts:46"
+  },
+  {
+    "teal": 179,
+    "source": "contracts\\VeritasVote.algo.ts:46"
+  },
+  {
+    "teal": 180,
+    "source": "contracts\\VeritasVote.algo.ts:46"
+  },
+  {
+    "teal": 181,
+    "source": "contracts\\VeritasVote.algo.ts:46"
+  },
+  {
+    "teal": 182,
+    "source": "contracts\\VeritasVote.algo.ts:46"
+  },
+  {
+    "teal": 186,
+    "source": "contracts\\VeritasVote.algo.ts:46"
+  },
+  {
+    "teal": 189,
+    "source": "contracts\\VeritasVote.algo.ts:46"
+  },
+  {
+    "teal": 190,
+    "source": "contracts\\VeritasVote.algo.ts:46"
+  },
+  {
+    "teal": 194,
+    "source": "contracts\\VeritasVote.algo.ts:55"
+  },
+  {
+    "teal": 195,
+    "source": "contracts\\VeritasVote.algo.ts:55"
+  },
+  {
+    "teal": 196,
+    "source": "contracts\\VeritasVote.algo.ts:55"
+  },
+  {
+    "teal": 197,
+    "source": "contracts\\VeritasVote.algo.ts:55"
+  },
+  {
+    "teal": 198,
+    "source": "contracts\\VeritasVote.algo.ts:55"
+  },
+  {
+    "teal": 199,
+    "source": "contracts\\VeritasVote.algo.ts:55"
+  },
+  {
+    "teal": 203,
+    "source": "contracts\\VeritasVote.algo.ts:57"
+  },
+  {
+    "teal": 204,
+    "source": "contracts\\VeritasVote.algo.ts:57"
+  },
+  {
+    "teal": 205,
+    "source": "contracts\\VeritasVote.algo.ts:57"
+  },
+  {
+    "teal": 224,
+    "source": "contracts\\VeritasVote.algo.ts:59"
+  },
+  {
+    "teal": 225,
+    "source": "contracts\\VeritasVote.algo.ts:59"
+  },
+  {
+    "teal": 226,
+    "source": "contracts\\VeritasVote.algo.ts:59"
+  },
+  {
+    "teal": 227,
+    "source": "contracts\\VeritasVote.algo.ts:60"
+  },
+  {
+    "teal": 228,
+    "source": "contracts\\VeritasVote.algo.ts:60"
+  },
+  {
+    "teal": 229,
+    "source": "contracts\\VeritasVote.algo.ts:60"
+  },
+  {
+    "teal": 230,
+    "source": "contracts\\VeritasVote.algo.ts:60"
+  },
+  {
+    "teal": 231,
+    "source": "contracts\\VeritasVote.algo.ts:60"
+  },
+  {
+    "teal": 232,
+    "source": "contracts\\VeritasVote.algo.ts:60"
+  },
+  {
+    "teal": 233,
+    "source": "contracts\\VeritasVote.algo.ts:60"
+  },
+  {
+    "teal": 234,
+    "source": "contracts\\VeritasVote.algo.ts:60"
+  },
+  {
+    "teal": 235,
+    "source": "contracts\\VeritasVote.algo.ts:61"
+  },
+  {
+    "teal": 236,
+    "source": "contracts\\VeritasVote.algo.ts:61"
+  },
+  {
+    "teal": 237,
+    "source": "contracts\\VeritasVote.algo.ts:61"
+  },
+  {
+    "teal": 238,
+    "source": "contracts\\VeritasVote.algo.ts:61"
+  },
+  {
+    "teal": 239,
+    "source": "contracts\\VeritasVote.algo.ts:61"
+  },
+  {
+    "teal": 240,
+    "source": "contracts\\VeritasVote.algo.ts:61"
+  },
+  {
+    "teal": 241,
+    "source": "contracts\\VeritasVote.algo.ts:61"
+  },
+  {
+    "teal": 242,
+    "source": "contracts\\VeritasVote.algo.ts:61"
+  },
+  {
+    "teal": 243,
+    "source": "contracts\\VeritasVote.algo.ts:62"
+  },
+  {
+    "teal": 244,
+    "source": "contracts\\VeritasVote.algo.ts:62"
+  },
+  {
+    "teal": 245,
+    "source": "contracts\\VeritasVote.algo.ts:62"
+  },
+  {
+    "teal": 246,
+    "source": "contracts\\VeritasVote.algo.ts:62"
+  },
+  {
+    "teal": 247,
+    "source": "contracts\\VeritasVote.algo.ts:62"
+  },
+  {
+    "teal": 248,
+    "source": "contracts\\VeritasVote.algo.ts:62"
+  },
+  {
+    "teal": 249,
+    "source": "contracts\\VeritasVote.algo.ts:62"
+  },
+  {
+    "teal": 250,
+    "source": "contracts\\VeritasVote.algo.ts:62"
+  },
+  {
+    "teal": 251,
+    "source": "contracts\\VeritasVote.algo.ts:63"
+  },
+  {
+    "teal": 252,
+    "source": "contracts\\VeritasVote.algo.ts:63"
+  },
+  {
+    "teal": 253,
+    "source": "contracts\\VeritasVote.algo.ts:63"
+  },
+  {
+    "teal": 254,
+    "source": "contracts\\VeritasVote.algo.ts:63"
+  },
+  {
+    "teal": 255,
+    "source": "contracts\\VeritasVote.algo.ts:63"
+  },
+  {
+    "teal": 256,
+    "source": "contracts\\VeritasVote.algo.ts:63"
+  },
+  {
+    "teal": 257,
+    "source": "contracts\\VeritasVote.algo.ts:63"
+  },
+  {
+    "teal": 258,
+    "source": "contracts\\VeritasVote.algo.ts:63"
+  },
+  {
+    "teal": 259,
+    "source": "contracts\\VeritasVote.algo.ts:64"
+  },
+  {
+    "teal": 260,
+    "source": "contracts\\VeritasVote.algo.ts:64"
+  },
+  {
+    "teal": 261,
+    "source": "contracts\\VeritasVote.algo.ts:64"
+  },
+  {
+    "teal": 262,
+    "source": "contracts\\VeritasVote.algo.ts:64"
+  },
+  {
+    "teal": 263,
+    "source": "contracts\\VeritasVote.algo.ts:64"
+  },
+  {
+    "teal": 264,
+    "source": "contracts\\VeritasVote.algo.ts:64"
+  },
+  {
+    "teal": 265,
+    "source": "contracts\\VeritasVote.algo.ts:64"
+  },
+  {
+    "teal": 266,
+    "source": "contracts\\VeritasVote.algo.ts:64"
+  },
+  {
+    "teal": 267,
+    "source": "contracts\\VeritasVote.algo.ts:65"
+  },
+  {
+    "teal": 268,
+    "source": "contracts\\VeritasVote.algo.ts:65"
+  },
+  {
+    "teal": 269,
+    "source": "contracts\\VeritasVote.algo.ts:66"
+  },
+  {
+    "teal": 270,
+    "source": "contracts\\VeritasVote.algo.ts:66"
+  },
+  {
+    "teal": 271,
+    "source": "contracts\\VeritasVote.algo.ts:67"
+  },
+  {
+    "teal": 272,
+    "source": "contracts\\VeritasVote.algo.ts:67"
+  },
+  {
+    "teal": 273,
+    "source": "contracts\\VeritasVote.algo.ts:68"
+  },
+  {
+    "teal": 274,
+    "source": "contracts\\VeritasVote.algo.ts:68"
+  },
+  {
+    "teal": 275,
+    "source": "contracts\\VeritasVote.algo.ts:69"
+  },
+  {
+    "teal": 276,
+    "source": "contracts\\VeritasVote.algo.ts:69"
+  },
+  {
+    "teal": 277,
+    "source": "contracts\\VeritasVote.algo.ts:69"
+  },
+  {
+    "teal": 278,
+    "source": "contracts\\VeritasVote.algo.ts:70"
+  },
+  {
+    "teal": 279,
+    "source": "contracts\\VeritasVote.algo.ts:70"
+  },
+  {
+    "teal": 280,
+    "source": "contracts\\VeritasVote.algo.ts:70"
+  },
+  {
+    "teal": 281,
+    "source": "contracts\\VeritasVote.algo.ts:70"
+  },
+  {
+    "teal": 282,
+    "source": "contracts\\VeritasVote.algo.ts:70"
+  },
+  {
+    "teal": 283,
+    "source": "contracts\\VeritasVote.algo.ts:71"
+  },
+  {
+    "teal": 284,
+    "source": "contracts\\VeritasVote.algo.ts:71"
+  },
+  {
+    "teal": 285,
+    "source": "contracts\\VeritasVote.algo.ts:71"
+  },
+  {
+    "teal": 286,
+    "source": "contracts\\VeritasVote.algo.ts:72"
+  },
+  {
+    "teal": 287,
+    "source": "contracts\\VeritasVote.algo.ts:72"
+  },
+  {
+    "teal": 288,
+    "source": "contracts\\VeritasVote.algo.ts:73"
+  },
+  {
+    "teal": 289,
+    "source": "contracts\\VeritasVote.algo.ts:73"
+  },
+  {
+    "teal": 290,
+    "source": "contracts\\VeritasVote.algo.ts:73"
+  },
+  {
+    "teal": 291,
+    "source": "contracts\\VeritasVote.algo.ts:73"
+  },
+  {
+    "teal": 292,
+    "source": "contracts\\VeritasVote.algo.ts:59"
+  },
+  {
+    "teal": 293,
+    "source": "contracts\\VeritasVote.algo.ts:59"
+  },
+  {
+    "teal": 294,
+    "source": "contracts\\VeritasVote.algo.ts:59"
+  },
+  {
+    "teal": 295,
+    "source": "contracts\\VeritasVote.algo.ts:59"
+  },
+  {
+    "teal": 299,
+    "source": "contracts\\VeritasVote.algo.ts:76"
+  },
+  {
+    "teal": 300,
+    "source": "contracts\\VeritasVote.algo.ts:76"
+  },
+  {
+    "teal": 301,
+    "source": "contracts\\VeritasVote.algo.ts:76"
+  },
+  {
+    "teal": 302,
+    "source": "contracts\\VeritasVote.algo.ts:76"
+  },
+  {
+    "teal": 303,
+    "source": "contracts\\VeritasVote.algo.ts:76"
+  },
+  {
+    "teal": 304,
+    "source": "contracts\\VeritasVote.algo.ts:76"
+  },
+  {
+    "teal": 305,
+    "source": "contracts\\VeritasVote.algo.ts:76"
+  },
+  {
+    "teal": 309,
+    "source": "contracts\\VeritasVote.algo.ts:77"
+  },
+  {
+    "teal": 310,
+    "source": "contracts\\VeritasVote.algo.ts:77"
+  },
+  {
+    "teal": 311,
+    "source": "contracts\\VeritasVote.algo.ts:77"
+  },
+  {
+    "teal": 312,
+    "source": "contracts\\VeritasVote.algo.ts:77"
+  },
+  {
+    "teal": 313,
+    "source": "contracts\\VeritasVote.algo.ts:77"
+  },
+  {
+    "teal": 317,
+    "source": "contracts\\VeritasVote.algo.ts:79"
+  },
+  {
+    "teal": 320,
+    "source": "contracts\\VeritasVote.algo.ts:46"
+  },
+  {
+    "teal": 323,
+    "source": "contracts\\VeritasVote.algo.ts:46"
+  },
+  {
+    "teal": 324,
+    "source": "contracts\\VeritasVote.algo.ts:46"
+  },
+  {
+    "teal": 329,
+    "source": "contracts\\VeritasVote.algo.ts:82"
+  },
+  {
+    "teal": 330,
+    "source": "contracts\\VeritasVote.algo.ts:82"
+  },
+  {
+    "teal": 333,
+    "source": "contracts\\VeritasVote.algo.ts:82"
+  },
+  {
+    "teal": 334,
+    "source": "contracts\\VeritasVote.algo.ts:82"
+  },
+  {
+    "teal": 337,
+    "source": "contracts\\VeritasVote.algo.ts:82"
+  },
+  {
+    "teal": 338,
+    "source": "contracts\\VeritasVote.algo.ts:82"
+  },
+  {
+    "teal": 339,
+    "source": "contracts\\VeritasVote.algo.ts:82"
+  },
+  {
+    "teal": 343,
+    "source": "contracts\\VeritasVote.algo.ts:82"
+  },
+  {
+    "teal": 346,
+    "source": "contracts\\VeritasVote.algo.ts:82"
+  },
+  {
+    "teal": 347,
+    "source": "contracts\\VeritasVote.algo.ts:82"
+  },
+  {
+    "teal": 351,
+    "source": "contracts\\VeritasVote.algo.ts:83"
+  },
+  {
+    "teal": 352,
+    "source": "contracts\\VeritasVote.algo.ts:83"
+  },
+  {
+    "teal": 353,
+    "source": "contracts\\VeritasVote.algo.ts:83"
+  },
+  {
+    "teal": 354,
+    "source": "contracts\\VeritasVote.algo.ts:83"
+  },
+  {
+    "teal": 357,
+    "source": "contracts\\VeritasVote.algo.ts:83",
+    "errorMessage": "Not enrolled"
+  },
+  {
+    "teal": 361,
+    "source": "contracts\\VeritasVote.algo.ts:85"
+  },
+  {
+    "teal": 362,
+    "source": "contracts\\VeritasVote.algo.ts:85"
+  },
+  {
+    "teal": 363,
+    "source": "contracts\\VeritasVote.algo.ts:85"
+  },
+  {
+    "teal": 367,
+    "source": "contracts\\VeritasVote.algo.ts:86"
+  },
+  {
+    "teal": 368,
+    "source": "contracts\\VeritasVote.algo.ts:85"
+  },
+  {
+    "teal": 369,
+    "source": "contracts\\VeritasVote.algo.ts:85"
+  },
+  {
+    "teal": 372,
+    "source": "contracts\\VeritasVote.algo.ts:85",
+    "errorMessage": "box value does not exist: this.polls(pollId).value"
+  },
+  {
+    "teal": 373,
+    "source": "contracts\\VeritasVote.algo.ts:86"
+  },
+  {
+    "teal": 374,
+    "source": "contracts\\VeritasVote.algo.ts:86"
+  },
+  {
+    "teal": 375,
+    "source": "contracts\\VeritasVote.algo.ts:86"
+  },
+  {
+    "teal": 376,
+    "source": "contracts\\VeritasVote.algo.ts:86"
+  },
+  {
+    "teal": 377,
+    "source": "contracts\\VeritasVote.algo.ts:86"
+  },
+  {
+    "teal": 378,
+    "source": "contracts\\VeritasVote.algo.ts:86"
+  },
+  {
+    "teal": 379,
+    "source": "contracts\\VeritasVote.algo.ts:86"
+  },
+  {
+    "teal": 380,
+    "source": "contracts\\VeritasVote.algo.ts:86"
+  },
+  {
+    "teal": 383,
+    "source": "contracts\\VeritasVote.algo.ts:86",
+    "errorMessage": "No VVOTE token"
+  },
+  {
+    "teal": 387,
+    "source": "contracts\\VeritasVote.algo.ts:88"
+  },
+  {
+    "teal": 388,
+    "source": "contracts\\VeritasVote.algo.ts:88"
+  },
+  {
+    "teal": 389,
+    "source": "contracts\\VeritasVote.algo.ts:88"
+  },
+  {
+    "teal": 390,
+    "source": "contracts\\VeritasVote.algo.ts:88"
+  },
+  {
+    "teal": 391,
+    "source": "contracts\\VeritasVote.algo.ts:88"
+  },
+  {
+    "teal": 395,
+    "source": "contracts\\VeritasVote.algo.ts:89"
+  },
+  {
+    "teal": 396,
+    "source": "contracts\\VeritasVote.algo.ts:89"
+  },
+  {
+    "teal": 397,
+    "source": "contracts\\VeritasVote.algo.ts:89"
+  },
+  {
+    "teal": 398,
+    "source": "contracts\\VeritasVote.algo.ts:89"
+  },
+  {
+    "teal": 399,
+    "source": "contracts\\VeritasVote.algo.ts:89"
+  },
+  {
+    "teal": 402,
+    "source": "contracts\\VeritasVote.algo.ts:89",
+    "errorMessage": "Already voted"
+  },
+  {
+    "teal": 406,
+    "source": "contracts\\VeritasVote.algo.ts:85"
+  },
+  {
+    "teal": 407,
+    "source": "contracts\\VeritasVote.algo.ts:85"
+  },
+  {
+    "teal": 410,
+    "source": "contracts\\VeritasVote.algo.ts:85",
+    "errorMessage": "box value does not exist: this.polls(pollId).value"
+  },
+  {
+    "teal": 411,
+    "source": "contracts\\VeritasVote.algo.ts:91"
+  },
+  {
+    "teal": 412,
+    "source": "contracts\\VeritasVote.algo.ts:91"
+  },
+  {
+    "teal": 413,
+    "source": "contracts\\VeritasVote.algo.ts:91"
+  },
+  {
+    "teal": 414,
+    "source": "contracts\\VeritasVote.algo.ts:91"
+  },
+  {
+    "teal": 415,
+    "source": "contracts\\VeritasVote.algo.ts:91"
+  },
+  {
+    "teal": 416,
+    "source": "contracts\\VeritasVote.algo.ts:91"
+  },
+  {
+    "teal": 419,
+    "source": "contracts\\VeritasVote.algo.ts:91",
+    "errorMessage": "Poll is not active"
+  },
+  {
+    "teal": 423,
+    "source": "contracts\\VeritasVote.algo.ts:92"
+  },
+  {
+    "teal": 424,
+    "source": "contracts\\VeritasVote.algo.ts:85"
+  },
+  {
+    "teal": 425,
+    "source": "contracts\\VeritasVote.algo.ts:85"
+  },
+  {
+    "teal": 428,
+    "source": "contracts\\VeritasVote.algo.ts:85",
+    "errorMessage": "box value does not exist: this.polls(pollId).value"
+  },
+  {
+    "teal": 429,
+    "source": "contracts\\VeritasVote.algo.ts:92"
+  },
+  {
+    "teal": 430,
+    "source": "contracts\\VeritasVote.algo.ts:92"
+  },
+  {
+    "teal": 431,
+    "source": "contracts\\VeritasVote.algo.ts:92"
+  },
+  {
+    "teal": 432,
+    "source": "contracts\\VeritasVote.algo.ts:92"
+  },
+  {
+    "teal": 433,
+    "source": "contracts\\VeritasVote.algo.ts:92"
+  },
+  {
+    "teal": 434,
+    "source": "contracts\\VeritasVote.algo.ts:92"
+  },
+  {
+    "teal": 435,
+    "source": "contracts\\VeritasVote.algo.ts:92"
+  },
+  {
+    "teal": 436,
+    "source": "contracts\\VeritasVote.algo.ts:92"
+  },
+  {
+    "teal": 437,
+    "source": "contracts\\VeritasVote.algo.ts:85"
+  },
+  {
+    "teal": 438,
+    "source": "contracts\\VeritasVote.algo.ts:85"
+  },
+  {
+    "teal": 441,
+    "source": "contracts\\VeritasVote.algo.ts:85",
+    "errorMessage": "box value does not exist: this.polls(pollId).value"
+  },
+  {
+    "teal": 442,
+    "source": "contracts\\VeritasVote.algo.ts:92"
+  },
+  {
+    "teal": 443,
+    "source": "contracts\\VeritasVote.algo.ts:92"
+  },
+  {
+    "teal": 444,
+    "source": "contracts\\VeritasVote.algo.ts:92"
+  },
+  {
+    "teal": 445,
+    "source": "contracts\\VeritasVote.algo.ts:92"
+  },
+  {
+    "teal": 446,
+    "source": "contracts\\VeritasVote.algo.ts:92"
+  },
+  {
+    "teal": 447,
+    "source": "contracts\\VeritasVote.algo.ts:92"
+  },
+  {
+    "teal": 451,
+    "source": "contracts\\VeritasVote.algo.ts:92",
+    "errorMessage": "Outside voting window"
+  },
+  {
+    "teal": 455,
+    "source": "contracts\\VeritasVote.algo.ts:94"
+  },
+  {
+    "teal": 456,
+    "source": "contracts\\VeritasVote.algo.ts:94"
+  },
+  {
+    "teal": 457,
+    "source": "contracts\\VeritasVote.algo.ts:94"
+  },
+  {
+    "teal": 458,
+    "source": "contracts\\VeritasVote.algo.ts:94"
+  },
+  {
+    "teal": 459,
+    "source": "contracts\\VeritasVote.algo.ts:94"
+  },
+  {
+    "teal": 460,
+    "source": "contracts\\VeritasVote.algo.ts:94"
+  },
+  {
+    "teal": 461,
+    "source": "contracts\\VeritasVote.algo.ts:94"
+  },
+  {
+    "teal": 465,
+    "source": "contracts\\VeritasVote.algo.ts:96"
+  },
+  {
+    "teal": 466,
+    "source": "contracts\\VeritasVote.algo.ts:96"
+  },
+  {
+    "teal": 467,
+    "source": "contracts\\VeritasVote.algo.ts:96"
+  },
+  {
+    "teal": 468,
+    "source": "contracts\\VeritasVote.algo.ts:96"
+  },
+  {
+    "teal": 469,
+    "source": "contracts\\VeritasVote.algo.ts:96"
+  },
+  {
+    "teal": 470,
+    "source": "contracts\\VeritasVote.algo.ts:96"
+  },
+  {
+    "teal": 471,
+    "source": "contracts\\VeritasVote.algo.ts:96"
+  },
+  {
+    "teal": 472,
+    "source": "contracts\\VeritasVote.algo.ts:96"
+  },
+  {
+    "teal": 473,
+    "source": "contracts\\VeritasVote.algo.ts:96"
+  },
+  {
+    "teal": 476,
+    "source": "contracts\\VeritasVote.algo.ts:96"
+  },
+  {
+    "teal": 477,
+    "source": "contracts\\VeritasVote.algo.ts:96"
+  },
+  {
+    "teal": 478,
+    "source": "contracts\\VeritasVote.algo.ts:96"
+  },
+  {
+    "teal": 479,
+    "source": "contracts\\VeritasVote.algo.ts:96"
+  },
+  {
+    "teal": 480,
+    "source": "contracts\\VeritasVote.algo.ts:96"
+  },
+  {
+    "teal": 481,
+    "source": "contracts\\VeritasVote.algo.ts:96"
+  },
+  {
+    "teal": 484,
+    "source": "contracts\\VeritasVote.algo.ts:96"
+  },
+  {
+    "teal": 485,
+    "source": "contracts\\VeritasVote.algo.ts:96"
+  },
+  {
+    "teal": 486,
+    "source": "contracts\\VeritasVote.algo.ts:96"
+  },
+  {
+    "teal": 487,
+    "source": "contracts\\VeritasVote.algo.ts:96"
+  },
+  {
+    "teal": 488,
+    "source": "contracts\\VeritasVote.algo.ts:96"
+  },
+  {
+    "teal": 489,
+    "source": "contracts\\VeritasVote.algo.ts:96"
+  },
+  {
+    "teal": 493,
+    "source": "contracts\\VeritasVote.algo.ts:96",
+    "errorMessage": "Invalid option"
+  },
+  {
+    "teal": 498,
+    "source": "contracts\\VeritasVote.algo.ts:98"
+  },
+  {
+    "teal": 499,
+    "source": "contracts\\VeritasVote.algo.ts:98"
+  },
+  {
+    "teal": 500,
+    "source": "contracts\\VeritasVote.algo.ts:98"
+  },
+  {
+    "teal": 501,
+    "source": "contracts\\VeritasVote.algo.ts:98"
+  },
+  {
+    "teal": 506,
+    "source": "contracts\\VeritasVote.algo.ts:85"
+  },
+  {
+    "teal": 507,
+    "source": "contracts\\VeritasVote.algo.ts:85"
+  },
+  {
+    "teal": 510,
+    "source": "contracts\\VeritasVote.algo.ts:85",
+    "errorMessage": "box value does not exist: this.polls(pollId).value"
+  },
+  {
+    "teal": 511,
+    "source": "contracts\\VeritasVote.algo.ts:99"
+  },
+  {
+    "teal": 512,
+    "source": "contracts\\VeritasVote.algo.ts:99"
+  },
+  {
+    "teal": 513,
+    "source": "contracts\\VeritasVote.algo.ts:99"
+  },
+  {
+    "teal": 514,
+    "source": "contracts\\VeritasVote.algo.ts:85"
+  },
+  {
+    "teal": 515,
+    "source": "contracts\\VeritasVote.algo.ts:85"
+  },
+  {
+    "teal": 518,
+    "source": "contracts\\VeritasVote.algo.ts:85",
+    "errorMessage": "box value does not exist: this.polls(pollId).value"
+  },
+  {
+    "teal": 519,
+    "source": "contracts\\VeritasVote.algo.ts:99"
+  },
+  {
+    "teal": 520,
+    "source": "contracts\\VeritasVote.algo.ts:99"
+  },
+  {
+    "teal": 521,
+    "source": "contracts\\VeritasVote.algo.ts:99"
+  },
+  {
+    "teal": 522,
+    "source": "contracts\\VeritasVote.algo.ts:99"
+  },
+  {
+    "teal": 523,
+    "source": "contracts\\VeritasVote.algo.ts:99"
+  },
+  {
+    "teal": 524,
+    "source": "contracts\\VeritasVote.algo.ts:99"
+  },
+  {
+    "teal": 525,
+    "source": "contracts\\VeritasVote.algo.ts:99"
+  },
+  {
+    "teal": 526,
+    "source": "contracts\\VeritasVote.algo.ts:99"
+  },
+  {
+    "teal": 527,
+    "source": "contracts\\VeritasVote.algo.ts:85"
+  },
+  {
+    "teal": 528,
+    "source": "contracts\\VeritasVote.algo.ts:85"
+  },
+  {
+    "teal": 529,
+    "source": "contracts\\VeritasVote.algo.ts:85"
+  },
+  {
+    "teal": 530,
+    "source": "contracts\\VeritasVote.algo.ts:85"
+  },
+  {
+    "teal": 531,
+    "source": "contracts\\VeritasVote.algo.ts:85"
+  },
+  {
+    "teal": 532,
+    "source": "contracts\\VeritasVote.algo.ts:85"
+  },
+  {
+    "teal": 533,
+    "source": "contracts\\VeritasVote.algo.ts:98"
+  },
+  {
+    "teal": 538,
+    "source": "contracts\\VeritasVote.algo.ts:100"
+  },
+  {
+    "teal": 539,
+    "source": "contracts\\VeritasVote.algo.ts:100"
+  },
+  {
+    "teal": 540,
+    "source": "contracts\\VeritasVote.algo.ts:100"
+  },
+  {
+    "teal": 541,
+    "source": "contracts\\VeritasVote.algo.ts:100"
+  },
+  {
+    "teal": 546,
+    "source": "contracts\\VeritasVote.algo.ts:85"
+  },
+  {
+    "teal": 547,
+    "source": "contracts\\VeritasVote.algo.ts:85"
+  },
+  {
+    "teal": 550,
+    "source": "contracts\\VeritasVote.algo.ts:85",
+    "errorMessage": "box value does not exist: this.polls(pollId).value"
+  },
+  {
+    "teal": 551,
+    "source": "contracts\\VeritasVote.algo.ts:101"
+  },
+  {
+    "teal": 552,
+    "source": "contracts\\VeritasVote.algo.ts:101"
+  },
+  {
+    "teal": 553,
+    "source": "contracts\\VeritasVote.algo.ts:101"
+  },
+  {
+    "teal": 554,
+    "source": "contracts\\VeritasVote.algo.ts:85"
+  },
+  {
+    "teal": 555,
+    "source": "contracts\\VeritasVote.algo.ts:85"
+  },
+  {
+    "teal": 558,
+    "source": "contracts\\VeritasVote.algo.ts:85",
+    "errorMessage": "box value does not exist: this.polls(pollId).value"
+  },
+  {
+    "teal": 559,
+    "source": "contracts\\VeritasVote.algo.ts:101"
+  },
+  {
+    "teal": 560,
+    "source": "contracts\\VeritasVote.algo.ts:101"
+  },
+  {
+    "teal": 561,
+    "source": "contracts\\VeritasVote.algo.ts:101"
+  },
+  {
+    "teal": 562,
+    "source": "contracts\\VeritasVote.algo.ts:101"
+  },
+  {
+    "teal": 563,
+    "source": "contracts\\VeritasVote.algo.ts:101"
+  },
+  {
+    "teal": 564,
+    "source": "contracts\\VeritasVote.algo.ts:101"
+  },
+  {
+    "teal": 565,
+    "source": "contracts\\VeritasVote.algo.ts:101"
+  },
+  {
+    "teal": 566,
+    "source": "contracts\\VeritasVote.algo.ts:101"
+  },
+  {
+    "teal": 567,
+    "source": "contracts\\VeritasVote.algo.ts:85"
+  },
+  {
+    "teal": 568,
+    "source": "contracts\\VeritasVote.algo.ts:85"
+  },
+  {
+    "teal": 569,
+    "source": "contracts\\VeritasVote.algo.ts:85"
+  },
+  {
+    "teal": 570,
+    "source": "contracts\\VeritasVote.algo.ts:85"
+  },
+  {
+    "teal": 571,
+    "source": "contracts\\VeritasVote.algo.ts:85"
+  },
+  {
+    "teal": 572,
+    "source": "contracts\\VeritasVote.algo.ts:85"
+  },
+  {
+    "teal": 573,
+    "source": "contracts\\VeritasVote.algo.ts:100"
+  },
+  {
+    "teal": 578,
+    "source": "contracts\\VeritasVote.algo.ts:102"
+  },
+  {
+    "teal": 579,
+    "source": "contracts\\VeritasVote.algo.ts:102"
+  },
+  {
+    "teal": 580,
+    "source": "contracts\\VeritasVote.algo.ts:102"
+  },
+  {
+    "teal": 581,
+    "source": "contracts\\VeritasVote.algo.ts:102"
+  },
+  {
+    "teal": 586,
+    "source": "contracts\\VeritasVote.algo.ts:85"
+  },
+  {
+    "teal": 587,
+    "source": "contracts\\VeritasVote.algo.ts:85"
+  },
+  {
+    "teal": 590,
+    "source": "contracts\\VeritasVote.algo.ts:85",
+    "errorMessage": "box value does not exist: this.polls(pollId).value"
+  },
+  {
+    "teal": 591,
+    "source": "contracts\\VeritasVote.algo.ts:103"
+  },
+  {
+    "teal": 592,
+    "source": "contracts\\VeritasVote.algo.ts:103"
+  },
+  {
+    "teal": 593,
+    "source": "contracts\\VeritasVote.algo.ts:103"
+  },
+  {
+    "teal": 594,
+    "source": "contracts\\VeritasVote.algo.ts:85"
+  },
+  {
+    "teal": 595,
+    "source": "contracts\\VeritasVote.algo.ts:85"
+  },
+  {
+    "teal": 598,
+    "source": "contracts\\VeritasVote.algo.ts:85",
+    "errorMessage": "box value does not exist: this.polls(pollId).value"
+  },
+  {
+    "teal": 599,
+    "source": "contracts\\VeritasVote.algo.ts:103"
+  },
+  {
+    "teal": 600,
+    "source": "contracts\\VeritasVote.algo.ts:103"
+  },
+  {
+    "teal": 601,
+    "source": "contracts\\VeritasVote.algo.ts:103"
+  },
+  {
+    "teal": 602,
+    "source": "contracts\\VeritasVote.algo.ts:103"
+  },
+  {
+    "teal": 603,
+    "source": "contracts\\VeritasVote.algo.ts:103"
+  },
+  {
+    "teal": 604,
+    "source": "contracts\\VeritasVote.algo.ts:103"
+  },
+  {
+    "teal": 605,
+    "source": "contracts\\VeritasVote.algo.ts:103"
+  },
+  {
+    "teal": 606,
+    "source": "contracts\\VeritasVote.algo.ts:103"
+  },
+  {
+    "teal": 607,
+    "source": "contracts\\VeritasVote.algo.ts:85"
+  },
+  {
+    "teal": 608,
+    "source": "contracts\\VeritasVote.algo.ts:85"
+  },
+  {
+    "teal": 609,
+    "source": "contracts\\VeritasVote.algo.ts:85"
+  },
+  {
+    "teal": 610,
+    "source": "contracts\\VeritasVote.algo.ts:85"
+  },
+  {
+    "teal": 611,
+    "source": "contracts\\VeritasVote.algo.ts:85"
+  },
+  {
+    "teal": 612,
+    "source": "contracts\\VeritasVote.algo.ts:85"
+  },
+  {
+    "teal": 613,
+    "source": "contracts\\VeritasVote.algo.ts:102"
+  },
+  {
+    "teal": 618,
+    "source": "contracts\\VeritasVote.algo.ts:85"
+  },
+  {
+    "teal": 619,
+    "source": "contracts\\VeritasVote.algo.ts:85"
+  },
+  {
+    "teal": 622,
+    "source": "contracts\\VeritasVote.algo.ts:85",
+    "errorMessage": "box value does not exist: this.polls(pollId).value"
+  },
+  {
+    "teal": 623,
+    "source": "contracts\\VeritasVote.algo.ts:105"
+  },
+  {
+    "teal": 624,
+    "source": "contracts\\VeritasVote.algo.ts:105"
+  },
+  {
+    "teal": 625,
+    "source": "contracts\\VeritasVote.algo.ts:105"
+  },
+  {
+    "teal": 626,
+    "source": "contracts\\VeritasVote.algo.ts:85"
+  },
+  {
+    "teal": 627,
+    "source": "contracts\\VeritasVote.algo.ts:85"
+  },
+  {
+    "teal": 630,
+    "source": "contracts\\VeritasVote.algo.ts:85",
+    "errorMessage": "box value does not exist: this.polls(pollId).value"
+  },
+  {
+    "teal": 631,
+    "source": "contracts\\VeritasVote.algo.ts:105"
+  },
+  {
+    "teal": 632,
+    "source": "contracts\\VeritasVote.algo.ts:105"
+  },
+  {
+    "teal": 633,
+    "source": "contracts\\VeritasVote.algo.ts:105"
+  },
+  {
+    "teal": 634,
+    "source": "contracts\\VeritasVote.algo.ts:105"
+  },
+  {
+    "teal": 635,
+    "source": "contracts\\VeritasVote.algo.ts:105"
+  },
+  {
+    "teal": 636,
+    "source": "contracts\\VeritasVote.algo.ts:105"
+  },
+  {
+    "teal": 637,
+    "source": "contracts\\VeritasVote.algo.ts:105"
+  },
+  {
+    "teal": 638,
+    "source": "contracts\\VeritasVote.algo.ts:105"
+  },
+  {
+    "teal": 639,
+    "source": "contracts\\VeritasVote.algo.ts:85"
+  },
+  {
+    "teal": 640,
+    "source": "contracts\\VeritasVote.algo.ts:85"
+  },
+  {
+    "teal": 641,
+    "source": "contracts\\VeritasVote.algo.ts:85"
+  },
+  {
+    "teal": 642,
+    "source": "contracts\\VeritasVote.algo.ts:85"
+  },
+  {
+    "teal": 643,
+    "source": "contracts\\VeritasVote.algo.ts:85"
+  },
+  {
+    "teal": 644,
+    "source": "contracts\\VeritasVote.algo.ts:85"
+  },
+  {
+    "teal": 649,
+    "source": "contracts\\VeritasVote.algo.ts:108"
+  },
+  {
+    "teal": 650,
+    "source": "contracts\\VeritasVote.algo.ts:108"
+  },
+  {
+    "teal": 651,
+    "source": "contracts\\VeritasVote.algo.ts:108"
+  },
+  {
+    "teal": 652,
+    "source": "contracts\\VeritasVote.algo.ts:108"
+  },
+  {
+    "teal": 653,
+    "source": "contracts\\VeritasVote.algo.ts:108"
+  },
+  {
+    "teal": 654,
+    "source": "contracts\\VeritasVote.algo.ts:85"
+  },
+  {
+    "teal": 655,
+    "source": "contracts\\VeritasVote.algo.ts:85"
+  },
+  {
+    "teal": 658,
+    "source": "contracts\\VeritasVote.algo.ts:85",
+    "errorMessage": "box value does not exist: this.polls(pollId).value"
+  },
+  {
+    "teal": 659,
+    "source": "contracts\\VeritasVote.algo.ts:108"
+  },
+  {
+    "teal": 660,
+    "source": "contracts\\VeritasVote.algo.ts:82"
+  },
+  {
+    "teal": 665,
+    "source": "contracts\\VeritasVote.algo.ts:111"
+  },
+  {
+    "teal": 666,
+    "source": "contracts\\VeritasVote.algo.ts:111"
+  },
+  {
+    "teal": 669,
+    "source": "contracts\\VeritasVote.algo.ts:111"
+  },
+  {
+    "teal": 670,
+    "source": "contracts\\VeritasVote.algo.ts:111"
+  },
+  {
+    "teal": 671,
+    "source": "contracts\\VeritasVote.algo.ts:111"
+  },
+  {
+    "teal": 675,
+    "source": "contracts\\VeritasVote.algo.ts:111"
+  },
+  {
+    "teal": 678,
+    "source": "contracts\\VeritasVote.algo.ts:111"
+  },
+  {
+    "teal": 682,
+    "source": "contracts\\VeritasVote.algo.ts:112"
+  },
+  {
+    "teal": 683,
+    "source": "contracts\\VeritasVote.algo.ts:112"
+  },
+  {
+    "teal": 684,
+    "source": "contracts\\VeritasVote.algo.ts:112"
+  },
+  {
+    "teal": 688,
+    "source": "contracts\\VeritasVote.algo.ts:113"
+  },
+  {
+    "teal": 689,
+    "source": "contracts\\VeritasVote.algo.ts:112"
+  },
+  {
+    "teal": 690,
+    "source": "contracts\\VeritasVote.algo.ts:112"
+  },
+  {
+    "teal": 693,
+    "source": "contracts\\VeritasVote.algo.ts:112",
+    "errorMessage": "box value does not exist: this.polls(pollId).value"
+  },
+  {
+    "teal": 694,
+    "source": "contracts\\VeritasVote.algo.ts:113"
+  },
+  {
+    "teal": 695,
+    "source": "contracts\\VeritasVote.algo.ts:113"
+  },
+  {
+    "teal": 696,
+    "source": "contracts\\VeritasVote.algo.ts:113"
+  },
+  {
+    "teal": 697,
+    "source": "contracts\\VeritasVote.algo.ts:113"
+  },
+  {
+    "teal": 700,
+    "source": "contracts\\VeritasVote.algo.ts:113",
+    "errorMessage": "Only poll creator can close"
+  },
+  {
+    "teal": 704,
+    "source": "contracts\\VeritasVote.algo.ts:112"
+  },
+  {
+    "teal": 705,
+    "source": "contracts\\VeritasVote.algo.ts:112"
+  },
+  {
+    "teal": 708,
+    "source": "contracts\\VeritasVote.algo.ts:112",
+    "errorMessage": "box value does not exist: this.polls(pollId).value"
+  },
+  {
+    "teal": 709,
+    "source": "contracts\\VeritasVote.algo.ts:115"
+  },
+  {
+    "teal": 710,
+    "source": "contracts\\VeritasVote.algo.ts:115"
+  },
+  {
+    "teal": 711,
+    "source": "contracts\\VeritasVote.algo.ts:115"
+  },
+  {
+    "teal": 712,
+    "source": "contracts\\VeritasVote.algo.ts:115"
+  },
+  {
+    "teal": 713,
+    "source": "contracts\\VeritasVote.algo.ts:115"
+  },
+  {
+    "teal": 714,
+    "source": "contracts\\VeritasVote.algo.ts:112"
+  },
+  {
+    "teal": 715,
+    "source": "contracts\\VeritasVote.algo.ts:112"
+  },
+  {
+    "teal": 716,
+    "source": "contracts\\VeritasVote.algo.ts:112"
+  },
+  {
+    "teal": 717,
+    "source": "contracts\\VeritasVote.algo.ts:112"
+  },
+  {
+    "teal": 718,
+    "source": "contracts\\VeritasVote.algo.ts:112"
+  },
+  {
+    "teal": 719,
+    "source": "contracts\\VeritasVote.algo.ts:112"
+  },
+  {
+    "teal": 723,
+    "source": "contracts\\VeritasVote.algo.ts:116"
+  },
+  {
+    "teal": 724,
+    "source": "contracts\\VeritasVote.algo.ts:116"
+  },
+  {
+    "teal": 725,
+    "source": "contracts\\VeritasVote.algo.ts:116"
+  },
+  {
+    "teal": 726,
+    "source": "contracts\\VeritasVote.algo.ts:116"
+  },
+  {
+    "teal": 727,
+    "source": "contracts\\VeritasVote.algo.ts:116"
+  },
+  {
+    "teal": 728,
+    "source": "contracts\\VeritasVote.algo.ts:112"
+  },
+  {
+    "teal": 729,
+    "source": "contracts\\VeritasVote.algo.ts:112"
+  },
+  {
+    "teal": 732,
+    "source": "contracts\\VeritasVote.algo.ts:112",
+    "errorMessage": "box value does not exist: this.polls(pollId).value"
+  },
+  {
+    "teal": 733,
+    "source": "contracts\\VeritasVote.algo.ts:116"
+  },
+  {
+    "teal": 734,
+    "source": "contracts\\VeritasVote.algo.ts:111"
+  },
+  {
+    "teal": 739,
+    "source": "contracts\\VeritasVote.algo.ts:119"
+  },
+  {
+    "teal": 742,
+    "source": "contracts\\VeritasVote.algo.ts:119"
+  },
+  {
+    "teal": 743,
+    "source": "contracts\\VeritasVote.algo.ts:119"
+  },
+  {
+    "teal": 746,
+    "source": "contracts\\VeritasVote.algo.ts:119"
+  },
+  {
+    "teal": 747,
+    "source": "contracts\\VeritasVote.algo.ts:119"
+  },
+  {
+    "teal": 748,
+    "source": "contracts\\VeritasVote.algo.ts:119"
+  },
+  {
+    "teal": 749,
+    "source": "contracts\\VeritasVote.algo.ts:119"
+  },
+  {
+    "teal": 750,
+    "source": "contracts\\VeritasVote.algo.ts:119"
+  },
+  {
+    "teal": 754,
+    "source": "contracts\\VeritasVote.algo.ts:119"
+  },
+  {
+    "teal": 758,
+    "source": "contracts\\VeritasVote.algo.ts:120"
+  },
+  {
+    "teal": 759,
+    "source": "contracts\\VeritasVote.algo.ts:120"
+  },
+  {
+    "teal": 760,
+    "source": "contracts\\VeritasVote.algo.ts:120"
+  },
+  {
+    "teal": 763,
+    "source": "contracts\\VeritasVote.algo.ts:120",
+    "errorMessage": "box value does not exist: this.polls(pollId).value"
+  },
+  {
+    "teal": 764,
+    "source": "contracts\\VeritasVote.algo.ts:119"
+  },
+  {
+    "teal": 769,
+    "source": "contracts\\VeritasVote.algo.ts:123"
+  },
+  {
+    "teal": 772,
+    "source": "contracts\\VeritasVote.algo.ts:123"
+  },
+  {
+    "teal": 773,
+    "source": "contracts\\VeritasVote.algo.ts:123"
+  },
+  {
+    "teal": 774,
+    "source": "contracts\\VeritasVote.algo.ts:123"
+  },
+  {
+    "teal": 775,
+    "source": "contracts\\VeritasVote.algo.ts:123"
+  },
+  {
+    "teal": 776,
+    "source": "contracts\\VeritasVote.algo.ts:123"
+  },
+  {
+    "teal": 779,
+    "source": "contracts\\VeritasVote.algo.ts:123",
+    "errorMessage": "argument 0 (voter) for checkHasVoted must be a address"
+  },
+  {
+    "teal": 782,
+    "source": "contracts\\VeritasVote.algo.ts:123"
+  },
+  {
+    "teal": 783,
+    "source": "contracts\\VeritasVote.algo.ts:123"
+  },
+  {
+    "teal": 786,
+    "source": "contracts\\VeritasVote.algo.ts:123"
+  },
+  {
+    "teal": 787,
+    "source": "contracts\\VeritasVote.algo.ts:123"
+  },
+  {
+    "teal": 788,
+    "source": "contracts\\VeritasVote.algo.ts:123"
+  },
+  {
+    "teal": 789,
+    "source": "contracts\\VeritasVote.algo.ts:123"
+  },
+  {
+    "teal": 790,
+    "source": "contracts\\VeritasVote.algo.ts:123"
+  },
+  {
+    "teal": 791,
+    "source": "contracts\\VeritasVote.algo.ts:123"
+  },
+  {
+    "teal": 792,
+    "source": "contracts\\VeritasVote.algo.ts:123"
+  },
+  {
+    "teal": 793,
+    "source": "contracts\\VeritasVote.algo.ts:123"
+  },
+  {
+    "teal": 794,
+    "source": "contracts\\VeritasVote.algo.ts:123"
+  },
+  {
+    "teal": 798,
+    "source": "contracts\\VeritasVote.algo.ts:123"
+  },
+  {
+    "teal": 802,
+    "source": "contracts\\VeritasVote.algo.ts:124"
+  },
+  {
+    "teal": 803,
+    "source": "contracts\\VeritasVote.algo.ts:124"
+  },
+  {
+    "teal": 804,
+    "source": "contracts\\VeritasVote.algo.ts:124"
+  },
+  {
+    "teal": 805,
+    "source": "contracts\\VeritasVote.algo.ts:124"
+  },
+  {
+    "teal": 806,
+    "source": "contracts\\VeritasVote.algo.ts:124"
+  },
+  {
+    "teal": 807,
+    "source": "contracts\\VeritasVote.algo.ts:124"
+  },
+  {
+    "teal": 808,
+    "source": "contracts\\VeritasVote.algo.ts:124"
+  },
+  {
+    "teal": 809,
+    "source": "contracts\\VeritasVote.algo.ts:123"
+  },
+  {
+    "teal": 814,
+    "source": "contracts\\VeritasVote.algo.ts:127"
+  },
+  {
+    "teal": 817,
+    "source": "contracts\\VeritasVote.algo.ts:127"
+  },
+  {
+    "teal": 818,
+    "source": "contracts\\VeritasVote.algo.ts:127"
+  },
+  {
+    "teal": 819,
+    "source": "contracts\\VeritasVote.algo.ts:127"
+  },
+  {
+    "teal": 820,
+    "source": "contracts\\VeritasVote.algo.ts:127"
+  },
+  {
+    "teal": 821,
+    "source": "contracts\\VeritasVote.algo.ts:127"
+  },
+  {
+    "teal": 824,
+    "source": "contracts\\VeritasVote.algo.ts:127",
+    "errorMessage": "argument 0 (wallet) for checkIsEnrolled must be a address"
+  },
+  {
+    "teal": 827,
+    "source": "contracts\\VeritasVote.algo.ts:127"
+  },
+  {
+    "teal": 828,
+    "source": "contracts\\VeritasVote.algo.ts:127"
+  },
+  {
+    "teal": 829,
+    "source": "contracts\\VeritasVote.algo.ts:127"
+  },
+  {
+    "teal": 830,
+    "source": "contracts\\VeritasVote.algo.ts:127"
+  },
+  {
+    "teal": 831,
+    "source": "contracts\\VeritasVote.algo.ts:127"
+  },
+  {
+    "teal": 832,
+    "source": "contracts\\VeritasVote.algo.ts:127"
+  },
+  {
+    "teal": 833,
+    "source": "contracts\\VeritasVote.algo.ts:127"
+  },
+  {
+    "teal": 834,
+    "source": "contracts\\VeritasVote.algo.ts:127"
+  },
+  {
+    "teal": 835,
+    "source": "contracts\\VeritasVote.algo.ts:127"
+  },
+  {
+    "teal": 839,
+    "source": "contracts\\VeritasVote.algo.ts:127"
+  },
+  {
+    "teal": 843,
+    "source": "contracts\\VeritasVote.algo.ts:128"
+  },
+  {
+    "teal": 844,
+    "source": "contracts\\VeritasVote.algo.ts:128"
+  },
+  {
+    "teal": 845,
+    "source": "contracts\\VeritasVote.algo.ts:128"
+  },
+  {
+    "teal": 846,
+    "source": "contracts\\VeritasVote.algo.ts:128"
+  },
+  {
+    "teal": 847,
+    "source": "contracts\\VeritasVote.algo.ts:127"
+  },
+  {
+    "teal": 852,
+    "source": "contracts\\VeritasVote.algo.ts:131"
+  },
+  {
+    "teal": 855,
+    "source": "contracts\\VeritasVote.algo.ts:131"
+  },
+  {
+    "teal": 856,
+    "source": "contracts\\VeritasVote.algo.ts:131"
+  },
+  {
+    "teal": 857,
+    "source": "contracts\\VeritasVote.algo.ts:131"
+  },
+  {
+    "teal": 858,
+    "source": "contracts\\VeritasVote.algo.ts:131"
+  },
+  {
+    "teal": 859,
+    "source": "contracts\\VeritasVote.algo.ts:131"
+  },
+  {
+    "teal": 863,
+    "source": "contracts\\VeritasVote.algo.ts:131"
+  },
+  {
+    "teal": 870,
+    "source": "contracts\\VeritasVote.algo.ts:133"
+  },
+  {
+    "teal": 871,
+    "source": "contracts\\VeritasVote.algo.ts:133"
+  },
+  {
+    "teal": 872,
+    "source": "contracts\\VeritasVote.algo.ts:133"
+  },
+  {
+    "teal": 873,
+    "source": "contracts\\VeritasVote.algo.ts:134"
+  },
+  {
+    "teal": 874,
+    "source": "contracts\\VeritasVote.algo.ts:134"
+  },
+  {
+    "teal": 875,
+    "source": "contracts\\VeritasVote.algo.ts:134"
+  },
+  {
+    "teal": 876,
+    "source": "contracts\\VeritasVote.algo.ts:134"
+  },
+  {
+    "teal": 877,
+    "source": "contracts\\VeritasVote.algo.ts:131"
+  },
+  {
+    "teal": 880,
+    "source": "contracts\\VeritasVote.algo.ts:20"
+  },
+  {
+    "teal": 881,
+    "source": "contracts\\VeritasVote.algo.ts:20"
+  },
+  {
+    "teal": 884,
+    "source": "contracts\\VeritasVote.algo.ts:20"
+  },
+  {
+    "teal": 885,
+    "source": "contracts\\VeritasVote.algo.ts:20"
+  },
+  {
+    "teal": 886,
+    "source": "contracts\\VeritasVote.algo.ts:20"
+  },
+  {
+    "teal": 889,
+    "source": "contracts\\VeritasVote.algo.ts:20",
+    "errorMessage": "this contract does not implement the given ABI method for create NoOp"
+  },
+  {
+    "teal": 892,
+    "source": "contracts\\VeritasVote.algo.ts:20"
+  },
+  {
+    "teal": 893,
+    "source": "contracts\\VeritasVote.algo.ts:20"
+  },
+  {
+    "teal": 894,
+    "source": "contracts\\VeritasVote.algo.ts:20"
+  },
+  {
+    "teal": 895,
+    "source": "contracts\\VeritasVote.algo.ts:20"
+  },
+  {
+    "teal": 896,
+    "source": "contracts\\VeritasVote.algo.ts:20"
+  },
+  {
+    "teal": 897,
+    "source": "contracts\\VeritasVote.algo.ts:20"
+  },
+  {
+    "teal": 898,
+    "source": "contracts\\VeritasVote.algo.ts:20"
+  },
+  {
+    "teal": 899,
+    "source": "contracts\\VeritasVote.algo.ts:20"
+  },
+  {
+    "teal": 900,
+    "source": "contracts\\VeritasVote.algo.ts:20"
+  },
+  {
+    "teal": 901,
+    "source": "contracts\\VeritasVote.algo.ts:20"
+  },
+  {
+    "teal": 902,
+    "source": "contracts\\VeritasVote.algo.ts:20"
+  },
+  {
+    "teal": 905,
+    "source": "contracts\\VeritasVote.algo.ts:20",
+    "errorMessage": "this contract does not implement the given ABI method for call NoOp"
+  },
+  {
+    "teal": 908,
+    "source": "contracts\\VeritasVote.algo.ts:20"
+  },
+  {
+    "teal": 909,
+    "source": "contracts\\VeritasVote.algo.ts:20"
+  },
+  {
+    "teal": 910,
+    "source": "contracts\\VeritasVote.algo.ts:20"
+  },
+  {
+    "teal": 911,
+    "source": "contracts\\VeritasVote.algo.ts:20"
+  },
+  {
+    "teal": 912,
+    "source": "contracts\\VeritasVote.algo.ts:20"
+  },
+  {
+    "teal": 913,
+    "source": "contracts\\VeritasVote.algo.ts:20"
+  },
+  {
+    "teal": 914,
+    "source": "contracts\\VeritasVote.algo.ts:20"
+  },
+  {
+    "teal": 917,
+    "source": "contracts\\VeritasVote.algo.ts:20"
+  },
+  {
+    "teal": 918,
+    "source": "contracts\\VeritasVote.algo.ts:20"
+  },
+  {
+    "teal": 919,
+    "source": "contracts\\VeritasVote.algo.ts:20"
+  },
+  {
+    "teal": 920,
+    "source": "contracts\\VeritasVote.algo.ts:20"
+  },
+  {
+    "teal": 921,
+    "source": "contracts\\VeritasVote.algo.ts:20"
+  },
+  {
+    "teal": 922,
+    "source": "contracts\\VeritasVote.algo.ts:20"
+  },
+  {
+    "teal": 923,
+    "source": "contracts\\VeritasVote.algo.ts:20"
+  },
+  {
+    "teal": 924,
+    "source": "contracts\\VeritasVote.algo.ts:20"
+  },
+  {
+    "teal": 925,
+    "source": "contracts\\VeritasVote.algo.ts:20"
+  },
+  {
+    "teal": 926,
+    "source": "contracts\\VeritasVote.algo.ts:20"
+  },
+  {
+    "teal": 927,
+    "source": "contracts\\VeritasVote.algo.ts:20"
+  },
+  {
+    "teal": 928,
+    "source": "contracts\\VeritasVote.algo.ts:20"
+  },
+  {
+    "teal": 929,
+    "source": "contracts\\VeritasVote.algo.ts:20"
+  },
+  {
+    "teal": 930,
+    "source": "contracts\\VeritasVote.algo.ts:20"
+  },
+  {
+    "teal": 931,
+    "source": "contracts\\VeritasVote.algo.ts:20"
+  },
+  {
+    "teal": 932,
+    "source": "contracts\\VeritasVote.algo.ts:20"
+  },
+  {
+    "teal": 933,
+    "source": "contracts\\VeritasVote.algo.ts:20"
+  },
+  {
+    "teal": 934,
+    "source": "contracts\\VeritasVote.algo.ts:20"
+  },
+  {
+    "teal": 935,
+    "source": "contracts\\VeritasVote.algo.ts:20"
+  },
+  {
+    "teal": 936,
+    "source": "contracts\\VeritasVote.algo.ts:20"
+  },
+  {
+    "teal": 937,
+    "source": "contracts\\VeritasVote.algo.ts:20"
+  },
+  {
+    "teal": 938,
+    "source": "contracts\\VeritasVote.algo.ts:20"
+  }
+]

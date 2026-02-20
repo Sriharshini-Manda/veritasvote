@@ -1,0 +1,152 @@
+{
+  "name": "VeritasVote",
+  "desc": "",
+  "methods": [
+    {
+      "name": "bootstrap",
+      "args": [
+        {
+          "name": "enrollStart",
+          "type": "uint64"
+        },
+        {
+          "name": "enrollEnd",
+          "type": "uint64"
+        }
+      ],
+      "returns": {
+        "type": "void"
+      }
+    },
+    {
+      "name": "enrollStudent",
+      "args": [
+        {
+          "name": "studentWallet",
+          "type": "address"
+        }
+      ],
+      "returns": {
+        "type": "void"
+      }
+    },
+    {
+      "name": "createPoll",
+      "args": [
+        {
+          "name": "question",
+          "type": "string"
+        },
+        {
+          "name": "option1",
+          "type": "string"
+        },
+        {
+          "name": "option2",
+          "type": "string"
+        },
+        {
+          "name": "option3",
+          "type": "string"
+        },
+        {
+          "name": "option4",
+          "type": "string"
+        },
+        {
+          "name": "durationSeconds",
+          "type": "uint64"
+        },
+        {
+          "name": "requiredAssetId",
+          "type": "uint64"
+        }
+      ],
+      "returns": {
+        "type": "uint64"
+      }
+    },
+    {
+      "name": "castVote",
+      "args": [
+        {
+          "name": "pollId",
+          "type": "uint64"
+        },
+        {
+          "name": "optionIndex",
+          "type": "uint64"
+        }
+      ],
+      "returns": {
+        "type": "void"
+      }
+    },
+    {
+      "name": "closePoll",
+      "args": [
+        {
+          "name": "pollId",
+          "type": "uint64"
+        }
+      ],
+      "returns": {
+        "type": "void"
+      }
+    },
+    {
+      "name": "getPoll",
+      "args": [
+        {
+          "name": "pollId",
+          "type": "uint64"
+        }
+      ],
+      "returns": {
+        "type": "(string,string,string,string,string,uint64,uint64,uint64,uint64,uint64,uint64,uint64,address,bool)"
+      }
+    },
+    {
+      "name": "checkHasVoted",
+      "args": [
+        {
+          "name": "pollId",
+          "type": "uint64"
+        },
+        {
+          "name": "voter",
+          "type": "address"
+        }
+      ],
+      "returns": {
+        "type": "bool"
+      }
+    },
+    {
+      "name": "checkIsEnrolled",
+      "args": [
+        {
+          "name": "wallet",
+          "type": "address"
+        }
+      ],
+      "returns": {
+        "type": "bool"
+      }
+    },
+    {
+      "name": "getEnrollmentWindow",
+      "args": [],
+      "returns": {
+        "type": "(uint64,uint64)"
+      }
+    },
+    {
+      "name": "createApplication",
+      "args": [],
+      "returns": {
+        "type": "void"
+      }
+    }
+  ]
+}
